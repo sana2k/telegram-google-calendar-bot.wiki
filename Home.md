@@ -13,7 +13,7 @@ This wiki is the full manual. If you just want to run it, start with **[[Getting
 - **[[Configuration](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Configuration)](Configuration)** — every config constant explained, plus changing the timezone.
 - **[[Usage](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Usage)](Usage)** — commands, guided flows, and the phrasing that gets the best results.
 - **[[Architecture](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Architecture)](Architecture)** — how the pipeline works, what each file does, and the key design decisions.
-- **[[Security & Privacy](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-and-Privacy)](Security-and-Privacy)** — how secrets are handled and what to never commit.
+- **[[Security & Privacy](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-&-Privacy)](Security-and-Privacy)** — how secrets are handled and what to never commit.
 - **[[Troubleshooting](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Troubleshooting)](Troubleshooting)** — fixes for the common failures.
 - **[[FAQ](https://github.com/sana2k/telegram-google-calendar-bot/wiki/FAQ)](FAQ)** — why Telegram, costs, multi-user, timezones, and more.
 
