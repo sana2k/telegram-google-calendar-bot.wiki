@@ -24,7 +24,7 @@ sudo chown -R www-data:www-data /var/www/secrets/calendar-bot
 sudo chmod -R 700 /var/www/secrets/calendar-bot
 ```
 
-> The path must be **beside or above** your document root, never inside it — that's what keeps tokens un-downloadable. See [[Security & Privacy](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-and-Privacy)](Security-and-Privacy).
+> The path must be **beside or above** your document root, never inside it — that's what keeps tokens un-downloadable. See [[Security & Privacy](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-&-Privacy)](Security-and-Privacy).
 
 ## 3. Add your Google client & config
 
