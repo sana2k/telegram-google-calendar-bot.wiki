@@ -39,7 +39,7 @@ Yes — set `GOOGLE_CALENDAR_ID` to that calendar's address. The authorized acco
 
 ## Is my data private?
 
-Voice audio and your event text are sent to OpenAI to transcribe and parse; audio is deleted from the server right after. Events live in your Google Calendar. The bot stores nothing long-term beyond short-lived flow state. See [[Security & Privacy](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-and-Privacy)](Security-and-Privacy).
+Voice audio and your event text are sent to OpenAI to transcribe and parse; audio is deleted from the server right after. Events live in your Google Calendar. The bot stores nothing long-term beyond short-lived flow state. See [[Security & Privacy](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-&-Privacy)](Security-and-Privacy).
 
 ## Why plain PHP and no framework?
 
