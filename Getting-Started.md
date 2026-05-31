@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Getting Started</h1>
-<p>Before installing, gather four credentials. This page walks through each. Once you have them, move on to <strong><a href="https://claude.ai/chat/Installation">Installation</a></strong>.</p>
+<p>Before installing, gather four credentials. This page walks through each. Once you have them, move on to <strong><a href="https://github.com/sana2k/telegram-google-calendar-bot/wiki/Installation">Installation</a></strong>.</p>
 
 Credential | Where it goes
 -- | --
@@ -36,7 +36,7 @@ Google credentials.json | secrets directory (file)
 <ol>
 <li>Go to <a href="https://platform.openai.com/api-keys">platform.openai.com/api-keys</a> → <strong>Create new secret key</strong>.</li>
 <li>Copy it immediately (it's shown only once). That's your <strong><code>OPENAI_API_KEY</code></strong>.</li>
-<li>Add billing credit under <strong>Settings → Billing</strong>. Usage is tiny — a fraction of a cent per command (see <a href="https://claude.ai/chat/FAQ">FAQ</a>).</li>
+<li>Add billing credit under <strong>Settings → Billing</strong>. Usage is tiny — a fraction of a cent per command (see <a href="https://github.com/sana2k/telegram-google-calendar-bot/wiki/FAQ">FAQ</a>).</li>
 </ol>
 <hr>
 <h2>4. Google <code>credentials.json</code> (and <code>token.json</code>)</h2>
@@ -56,11 +56,11 @@ Google credentials.json | secrets directory (file)
 <li><strong>Exact redirect URI</strong> — must match <code>GOOGLE_REDIRECT_URI</code> character for character (scheme, domain, path, trailing slash all count).</li>
 <li><strong>HTTPS required</strong> — your domain needs a valid TLS certificate for both the Google redirect and the Telegram webhook.</li>
 </ul>
-<p>➡️ Next: <strong><a href="https://claude.ai/chat/Installation">Installation</a></strong></p></body></html><!--EndFragment-->
+<p>➡️ Next: <strong><a href="https://github.com/sana2k/telegram-google-calendar-bot/wiki/Installation">Installation</a></strong></p></body></html><!--EndFragment-->
 </body>
 </html># Getting Started
 
-Before installing, gather four credentials. This page walks through each. Once you have them, move on to **[[Installation](https://claude.ai/chat/Installation)](Installation)**.
+Before installing, gather four credentials. This page walks through each. Once you have them, move on to **[[Installation](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Installation)](Installation)**.
 
 | Credential | Where it goes |
 |---|---|
@@ -98,7 +98,7 @@ The bot only answers you, so it needs your numeric ID.
 
 1. Go to [[platform.openai.com/api-keys](https://platform.openai.com/api-keys)](https://platform.openai.com/api-keys) → **Create new secret key**.
 2. Copy it immediately (it's shown only once). That's your **`OPENAI_API_KEY`**.
-3. Add billing credit under **Settings → Billing**. Usage is tiny — a fraction of a cent per command (see [[FAQ](https://claude.ai/chat/FAQ)](FAQ)).
+3. Add billing credit under **Settings → Billing**. Usage is tiny — a fraction of a cent per command (see [[FAQ](https://github.com/sana2k/telegram-google-calendar-bot/wiki/FAQ)](FAQ)).
 
 ---
 
@@ -121,4 +121,4 @@ These cause the majority of "it won't connect" problems:
 - **Exact redirect URI** — must match `GOOGLE_REDIRECT_URI` character for character (scheme, domain, path, trailing slash all count).
 - **HTTPS required** — your domain needs a valid TLS certificate for both the Google redirect and the Telegram webhook.
 
-➡️ Next: **[[Installation](https://claude.ai/chat/Installation)](Installation)**
+➡️ Next: **[[Installation](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Installation)](Installation)**
