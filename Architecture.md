@@ -51,7 +51,7 @@ config.php | Secrets and paths (git-ignored).
 <h3>Validate before calling Google</h3>
 <p>Dates and times are regex-validated before building the API request, eliminating malformed-payload <code>400</code> errors. A date with no time becomes a clean all-day event instead of an error.</p>
 <h3>Secrets outside the web root</h3>
-<p><code>credentials.json</code>, <code>token.json</code>, audio, and state all live in a non-public directory so they can never be downloaded over HTTP. See <a href="https://claude.ai/chat/Security-and-Privacy">Security &amp; Privacy</a>.</p>
+<p><code>credentials.json</code>, <code>token.json</code>, audio, and state all live in a non-public directory so they can never be downloaded over HTTP. See <a href="https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-and-Privacy">Security &amp; Privacy</a>.</p>
 <h2>Why no framework?</h2>
 <p>It's a handful of stateless endpoint files and a few API calls. A framework would add weight without buying much here. Plain PHP keeps it easy to read, deploy on any host, and audit.</p></body></html><!--EndFragment-->
 </body>
@@ -116,7 +116,7 @@ Telegram retries webhooks that respond slowly, which was creating duplicate even
 Dates and times are regex-validated before building the API request, eliminating malformed-payload `400` errors. A date with no time becomes a clean all-day event instead of an error.
 
 ### Secrets outside the web root
-`credentials.json`, `token.json`, audio, and state all live in a non-public directory so they can never be downloaded over HTTP. See [[Security & Privacy](https://claude.ai/chat/Security-and-Privacy)](Security-and-Privacy).
+`credentials.json`, `token.json`, audio, and state all live in a non-public directory so they can never be downloaded over HTTP. See [[Security & Privacy](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-and-Privacy)](Security-and-Privacy).
 
 ## Why no framework?
 
