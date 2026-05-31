@@ -1,12 +1,12 @@
 # Installation
 
-Assumes you've gathered the four credentials in **[[Getting Started](https://claude.ai/chat/Getting-Started)](Getting-Started)**.
+Assumes you've gathered the four credentials in **[[Getting Started](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Getting-Started)](Getting-Started)**.
 
 ## Prerequisites
 
 - A server with **PHP 8.x**, the **cURL extension**, and **HTTPS** (Telegram webhooks require a valid TLS certificate).
 - **Composer**.
-- **PHP-FPM** recommended (lets the bot acknowledge Telegram instantly — see [[Architecture](https://claude.ai/chat/Architecture)](Architecture)). It works under mod_php too, just slower.
+- **PHP-FPM** recommended (lets the bot acknowledge Telegram instantly — see [[Architecture](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Architecture)](Architecture)). It works under mod_php too, just slower.
 
 ## 1. Clone & install dependencies
 
@@ -24,7 +24,7 @@ sudo chown -R www-data:www-data /var/www/secrets/calendar-bot
 sudo chmod -R 700 /var/www/secrets/calendar-bot
 ```
 
-> The path must be **beside or above** your document root, never inside it — that's what keeps tokens un-downloadable. See [[Security & Privacy](https://claude.ai/chat/Security-and-Privacy)](Security-and-Privacy).
+> The path must be **beside or above** your document root, never inside it — that's what keeps tokens un-downloadable. See [[Security & Privacy](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-and-Privacy)](Security-and-Privacy).
 
 ## 3. Add your Google client & config
 
@@ -40,7 +40,7 @@ cp config.example.php config.php
 
 ## 4. Configure
 
-Edit `config.php` with your four credentials and paths. Every constant is explained in **[[Configuration](https://claude.ai/chat/Configuration)](Configuration)**.
+Edit `config.php` with your four credentials and paths. Every constant is explained in **[[Configuration](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Configuration)](Configuration)**.
 
 ## 5. Authorize Google (one time)
 
@@ -80,4 +80,4 @@ curl -s "https://api.telegram.org/bot<TELEGRAM_BOT_TOKEN>/setMyCommands" \
 
 Send `/help` to your bot. Then try `Create a test meeting tomorrow at 3pm`. If it creates the event and replies with a link, you're live.
 
-If anything fails, see **[[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting)**.
+If anything fails, see **[[Troubleshooting](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Troubleshooting)](Troubleshooting)**.
