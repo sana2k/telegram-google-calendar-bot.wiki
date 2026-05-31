@@ -23,7 +23,7 @@ Not by design. It's locked to a single `OWNER_CHAT_ID` for security and simplici
 
 ## What timezone does it use?
 
-`Asia/Dubai`, hardcoded. To change it, replace every `'Asia/Dubai'` in `google_calendar.php`, `openai.php`, and `telegram_webhook.php` with your [[PHP timezone](https://www.php.net/manual/en/timezones.php)](https://www.php.net/manual/en/timezones.php). See [[Configuration](https://claude.ai/chat/Configuration)](Configuration).
+`Asia/Dubai`, hardcoded. To change it, replace every `'Asia/Dubai'` in `google_calendar.php`, `openai.php`, and `telegram_webhook.php` with your [[PHP timezone](https://www.php.net/manual/en/timezones.php)](https://www.php.net/manual/en/timezones.php). See [[Configuration](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Configuration)](Configuration).
 
 ## Does it work with Outlook / Microsoft calendars?
 
@@ -35,15 +35,15 @@ Whisper is multilingual, so transcription handles many languages. The parser pro
 
 ## Can I use a calendar other than my primary one?
 
-Yes — set `GOOGLE_CALENDAR_ID` to that calendar's address. The authorized account needs write access. See [[Configuration](https://claude.ai/chat/Configuration)](Configuration).
+Yes — set `GOOGLE_CALENDAR_ID` to that calendar's address. The authorized account needs write access. See [[Configuration](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Configuration)](Configuration).
 
 ## Is my data private?
 
-Voice audio and your event text are sent to OpenAI to transcribe and parse; audio is deleted from the server right after. Events live in your Google Calendar. The bot stores nothing long-term beyond short-lived flow state. See [[Security & Privacy](https://claude.ai/chat/Security-and-Privacy)](Security-and-Privacy).
+Voice audio and your event text are sent to OpenAI to transcribe and parse; audio is deleted from the server right after. Events live in your Google Calendar. The bot stores nothing long-term beyond short-lived flow state. See [[Security & Privacy](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-and-Privacy)](Security-and-Privacy).
 
 ## Why plain PHP and no framework?
 
-It's a few stateless endpoints and some API calls. A framework would add weight without much benefit. Plain PHP is easy to read, deploy anywhere, and audit. See [[Architecture](https://claude.ai/chat/Architecture)](Architecture).
+It's a few stateless endpoints and some API calls. A framework would add weight without much benefit. Plain PHP is easy to read, deploy anywhere, and audit. See [[Architecture](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Architecture)](Architecture).
 
 ## Why did an event get created as "Untitled"?
 
