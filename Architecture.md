@@ -116,7 +116,7 @@ Telegram retries webhooks that respond slowly, which was creating duplicate even
 Dates and times are regex-validated before building the API request, eliminating malformed-payload `400` errors. A date with no time becomes a clean all-day event instead of an error.
 
 ### Secrets outside the web root
-`credentials.json`, `token.json`, audio, and state all live in a non-public directory so they can never be downloaded over HTTP. See [[Security & Privacy](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-and-Privacy)](Security-and-Privacy).
+`credentials.json`, `token.json`, audio, and state all live in a non-public directory so they can never be downloaded over HTTP. See [[Security & Privacy](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-&-Privacy)](Security-and-Privacy).
 
 ## Why no framework?
 
