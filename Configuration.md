@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Configuration</h1>
-<p>All settings live in <code>config.php</code>. Start from <code>config.example.php</code> and fill in your values. <strong>Never commit <code>config.php</code></strong> — see <a href="https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-and-Privacy">Security &amp; Privacy</a>.</p>
+<p>All settings live in <code>config.php</code>. Start from <code>config.example.php</code> and fill in your values. <strong>Never commit <code>config.php</code></strong> — see <a href="https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-&-Privacy">Security &amp; Privacy</a>.</p>
 <pre><code class="language-php">&lt;?php
 // Telegram
 define('TELEGRAM_BOT_TOKEN', 'YOUR_BOT_TOKEN');
@@ -51,7 +51,7 @@ GOOGLE_TOKEN_FILE | Path where the access/refresh token is stored (auto-created 
 </body>
 </html># Configuration
 
-All settings live in `config.php`. Start from `config.example.php` and fill in your values. **Never commit `config.php`** — see [[Security & Privacy](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-and-Privacy)](Security-and-Privacy).
+All settings live in `config.php`. Start from `config.example.php` and fill in your values. **Never commit `config.php`** — see [[Security & Privacy](https://github.com/sana2k/telegram-google-calendar-bot/wiki/Security-&-Privacy)](Security-and-Privacy).
 
 ```php
 <?php
